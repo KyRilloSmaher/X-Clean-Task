@@ -1,0 +1,479 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F46A2E43-6B87-4A43-A512-BCCB67F63055}|SubscriptionAndMembershipManagementSystem.Application\\SubscriptionAndMembershipManagementSystem.Application.csproj|c:\\users\\nanochip\\desktop\\subscriptionandmembershipmanagementsystem\\subscriptionandmembershipmanagementsystem.application\\moduleapplicationdependencies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F46A2E43-6B87-4A43-A512-BCCB67F63055}|SubscriptionAndMembershipManagementSystem.Application\\SubscriptionAndMembershipManagementSystem.Application.csproj|solutionrelative:subscriptionandmembershipmanagementsystem.application\\moduleapplicationdependencies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{741198BF-1F86-4255-86A9-010E4AF30A01}|SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.csproj|c:\\users\\nanochip\\desktop\\subscriptionandmembershipmanagementsystem\\subscriptionandmembershipmanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{741198BF-1F86-4255-86A9-010E4AF30A01}|SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.csproj|solutionrelative:subscriptionandmembershipmanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{741198BF-1F86-4255-86A9-010E4AF30A01}|SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.csproj|c:\\users\\nanochip\\desktop\\subscriptionandmembershipmanagementsystem\\subscriptionandmembershipmanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{741198BF-1F86-4255-86A9-010E4AF30A01}|SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.csproj|solutionrelative:subscriptionandmembershipmanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC0FC01-DEB7-4D69-859F-C1D501BA019F}|SubscriptionAndMembershipManagementSystem.InfraStructure\\SubscriptionAndMembershipManagementSystem.InfraStructure.csproj|c:\\users\\nanochip\\desktop\\subscriptionandmembershipmanagementsystem\\subscriptionandmembershipmanagementsystem.infrastructure\\repositories\\paymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC0FC01-DEB7-4D69-859F-C1D501BA019F}|SubscriptionAndMembershipManagementSystem.InfraStructure\\SubscriptionAndMembershipManagementSystem.InfraStructure.csproj|solutionrelative:subscriptionandmembershipmanagementsystem.infrastructure\\repositories\\paymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F46A2E43-6B87-4A43-A512-BCCB67F63055}|SubscriptionAndMembershipManagementSystem.Application\\SubscriptionAndMembershipManagementSystem.Application.csproj|c:\\users\\nanochip\\desktop\\subscriptionandmembershipmanagementsystem\\subscriptionandmembershipmanagementsystem.application\\services\\subscriptionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F46A2E43-6B87-4A43-A512-BCCB67F63055}|SubscriptionAndMembershipManagementSystem.Application\\SubscriptionAndMembershipManagementSystem.Application.csproj|solutionrelative:subscriptionandmembershipmanagementsystem.application\\services\\subscriptionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F006E3D1-C330-43A6-BBBC-7766216D0856}|SubscriptionAndMembershipManagementSystem.Domain\\SubscriptionAndMembershipManagementSystem.Domain.csproj|c:\\users\\nanochip\\desktop\\subscriptionandmembershipmanagementsystem\\subscriptionandmembershipmanagementsystem.domain\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F006E3D1-C330-43A6-BBBC-7766216D0856}|SubscriptionAndMembershipManagementSystem.Domain\\SubscriptionAndMembershipManagementSystem.Domain.csproj|solutionrelative:subscriptionandmembershipmanagementsystem.domain\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC0FC01-DEB7-4D69-859F-C1D501BA019F}|SubscriptionAndMembershipManagementSystem.InfraStructure\\SubscriptionAndMembershipManagementSystem.InfraStructure.csproj|c:\\users\\nanochip\\desktop\\subscriptionandmembershipmanagementsystem\\subscriptionandmembershipmanagementsystem.infrastructure\\configurations\\paymentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC0FC01-DEB7-4D69-859F-C1D501BA019F}|SubscriptionAndMembershipManagementSystem.InfraStructure\\SubscriptionAndMembershipManagementSystem.InfraStructure.csproj|solutionrelative:subscriptionandmembershipmanagementsystem.infrastructure\\configurations\\paymentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC0FC01-DEB7-4D69-859F-C1D501BA019F}|SubscriptionAndMembershipManagementSystem.InfraStructure\\SubscriptionAndMembershipManagementSystem.InfraStructure.csproj|c:\\users\\nanochip\\desktop\\subscriptionandmembershipmanagementsystem\\subscriptionandmembershipmanagementsystem.infrastructure\\repositories\\subscribtionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC0FC01-DEB7-4D69-859F-C1D501BA019F}|SubscriptionAndMembershipManagementSystem.InfraStructure\\SubscriptionAndMembershipManagementSystem.InfraStructure.csproj|solutionrelative:subscriptionandmembershipmanagementsystem.infrastructure\\repositories\\subscribtionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC0FC01-DEB7-4D69-859F-C1D501BA019F}|SubscriptionAndMembershipManagementSystem.InfraStructure\\SubscriptionAndMembershipManagementSystem.InfraStructure.csproj|c:\\users\\nanochip\\desktop\\subscriptionandmembershipmanagementsystem\\subscriptionandmembershipmanagementsystem.infrastructure\\context\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC0FC01-DEB7-4D69-859F-C1D501BA019F}|SubscriptionAndMembershipManagementSystem.InfraStructure\\SubscriptionAndMembershipManagementSystem.InfraStructure.csproj|solutionrelative:subscriptionandmembershipmanagementsystem.infrastructure\\context\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{741198BF-1F86-4255-86A9-010E4AF30A01}|SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.csproj|c:\\users\\nanochip\\desktop\\subscriptionandmembershipmanagementsystem\\subscriptionandmembershipmanagementsystem\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{741198BF-1F86-4255-86A9-010E4AF30A01}|SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.csproj|solutionrelative:subscriptionandmembershipmanagementsystem\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{741198BF-1F86-4255-86A9-010E4AF30A01}|SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.csproj|c:\\users\\nanochip\\desktop\\subscriptionandmembershipmanagementsystem\\subscriptionandmembershipmanagementsystem\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{741198BF-1F86-4255-86A9-010E4AF30A01}|SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.csproj|solutionrelative:subscriptionandmembershipmanagementsystem\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC0FC01-DEB7-4D69-859F-C1D501BA019F}|SubscriptionAndMembershipManagementSystem.InfraStructure\\SubscriptionAndMembershipManagementSystem.InfraStructure.csproj|c:\\users\\nanochip\\desktop\\subscriptionandmembershipmanagementsystem\\subscriptionandmembershipmanagementsystem.infrastructure\\configurations\\subscriptionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC0FC01-DEB7-4D69-859F-C1D501BA019F}|SubscriptionAndMembershipManagementSystem.InfraStructure\\SubscriptionAndMembershipManagementSystem.InfraStructure.csproj|solutionrelative:subscriptionandmembershipmanagementsystem.infrastructure\\configurations\\subscriptionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F46A2E43-6B87-4A43-A512-BCCB67F63055}|SubscriptionAndMembershipManagementSystem.Application\\SubscriptionAndMembershipManagementSystem.Application.csproj|c:\\users\\nanochip\\desktop\\subscriptionandmembershipmanagementsystem\\subscriptionandmembershipmanagementsystem.application\\services\\paymentprocessservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F46A2E43-6B87-4A43-A512-BCCB67F63055}|SubscriptionAndMembershipManagementSystem.Application\\SubscriptionAndMembershipManagementSystem.Application.csproj|solutionrelative:subscriptionandmembershipmanagementsystem.application\\services\\paymentprocessservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F46A2E43-6B87-4A43-A512-BCCB67F63055}|SubscriptionAndMembershipManagementSystem.Application\\SubscriptionAndMembershipManagementSystem.Application.csproj|c:\\users\\nanochip\\desktop\\subscriptionandmembershipmanagementsystem\\subscriptionandmembershipmanagementsystem.application\\iservices\\ipaymentprocessservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F46A2E43-6B87-4A43-A512-BCCB67F63055}|SubscriptionAndMembershipManagementSystem.Application\\SubscriptionAndMembershipManagementSystem.Application.csproj|solutionrelative:subscriptionandmembershipmanagementsystem.application\\iservices\\ipaymentprocessservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F46A2E43-6B87-4A43-A512-BCCB67F63055}|SubscriptionAndMembershipManagementSystem.Application\\SubscriptionAndMembershipManagementSystem.Application.csproj|c:\\users\\nanochip\\desktop\\subscriptionandmembershipmanagementsystem\\subscriptionandmembershipmanagementsystem.application\\services\\iplanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F46A2E43-6B87-4A43-A512-BCCB67F63055}|SubscriptionAndMembershipManagementSystem.Application\\SubscriptionAndMembershipManagementSystem.Application.csproj|solutionrelative:subscriptionandmembershipmanagementsystem.application\\services\\iplanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC0FC01-DEB7-4D69-859F-C1D501BA019F}|SubscriptionAndMembershipManagementSystem.InfraStructure\\SubscriptionAndMembershipManagementSystem.InfraStructure.csproj|c:\\users\\nanochip\\desktop\\subscriptionandmembershipmanagementsystem\\subscriptionandmembershipmanagementsystem.infrastructure\\moduleinfrastracturedependencies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC0FC01-DEB7-4D69-859F-C1D501BA019F}|SubscriptionAndMembershipManagementSystem.InfraStructure\\SubscriptionAndMembershipManagementSystem.InfraStructure.csproj|solutionrelative:subscriptionandmembershipmanagementsystem.infrastructure\\moduleinfrastracturedependencies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{741198BF-1F86-4255-86A9-010E4AF30A01}|SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.csproj|c:\\users\\nanochip\\desktop\\subscriptionandmembershipmanagementsystem\\subscriptionandmembershipmanagementsystem\\controllers\\plancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{741198BF-1F86-4255-86A9-010E4AF30A01}|SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.csproj|solutionrelative:subscriptionandmembershipmanagementsystem\\controllers\\plancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{741198BF-1F86-4255-86A9-010E4AF30A01}|SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.csproj|c:\\users\\nanochip\\desktop\\subscriptionandmembershipmanagementsystem\\subscriptionandmembershipmanagementsystem\\controllers\\subscriptioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{741198BF-1F86-4255-86A9-010E4AF30A01}|SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.csproj|solutionrelative:subscriptionandmembershipmanagementsystem\\controllers\\subscriptioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{741198BF-1F86-4255-86A9-010E4AF30A01}|SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.csproj|c:\\users\\nanochip\\desktop\\subscriptionandmembershipmanagementsystem\\subscriptionandmembershipmanagementsystem\\controllers\\usersubscriptioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{741198BF-1F86-4255-86A9-010E4AF30A01}|SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.csproj|solutionrelative:subscriptionandmembershipmanagementsystem\\controllers\\usersubscriptioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{741198BF-1F86-4255-86A9-010E4AF30A01}|SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.csproj|c:\\users\\nanochip\\desktop\\subscriptionandmembershipmanagementsystem\\subscriptionandmembershipmanagementsystem\\helpers\\generalresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{741198BF-1F86-4255-86A9-010E4AF30A01}|SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.csproj|solutionrelative:subscriptionandmembershipmanagementsystem\\helpers\\generalresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{741198BF-1F86-4255-86A9-010E4AF30A01}|SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.csproj|c:\\users\\nanochip\\desktop\\subscriptionandmembershipmanagementsystem\\subscriptionandmembershipmanagementsystem\\middlewares\\errorhandlermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{741198BF-1F86-4255-86A9-010E4AF30A01}|SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.csproj|solutionrelative:subscriptionandmembershipmanagementsystem\\middlewares\\errorhandlermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{741198BF-1F86-4255-86A9-010E4AF30A01}|SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.csproj|c:\\users\\nanochip\\desktop\\subscriptionandmembershipmanagementsystem\\subscriptionandmembershipmanagementsystem\\subscriptionandmembershipmanagementsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{741198BF-1F86-4255-86A9-010E4AF30A01}|SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.csproj|solutionrelative:subscriptionandmembershipmanagementsystem\\subscriptionandmembershipmanagementsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F46A2E43-6B87-4A43-A512-BCCB67F63055}|SubscriptionAndMembershipManagementSystem.Application\\SubscriptionAndMembershipManagementSystem.Application.csproj|c:\\users\\nanochip\\desktop\\subscriptionandmembershipmanagementsystem\\subscriptionandmembershipmanagementsystem.application\\dtos\\plans\\createplandto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F46A2E43-6B87-4A43-A512-BCCB67F63055}|SubscriptionAndMembershipManagementSystem.Application\\SubscriptionAndMembershipManagementSystem.Application.csproj|solutionrelative:subscriptionandmembershipmanagementsystem.application\\dtos\\plans\\createplandto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC0FC01-DEB7-4D69-859F-C1D501BA019F}|SubscriptionAndMembershipManagementSystem.InfraStructure\\SubscriptionAndMembershipManagementSystem.InfraStructure.csproj|c:\\users\\nanochip\\desktop\\subscriptionandmembershipmanagementsystem\\subscriptionandmembershipmanagementsystem.infrastructure\\repositories\\planrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC0FC01-DEB7-4D69-859F-C1D501BA019F}|SubscriptionAndMembershipManagementSystem.InfraStructure\\SubscriptionAndMembershipManagementSystem.InfraStructure.csproj|solutionrelative:subscriptionandmembershipmanagementsystem.infrastructure\\repositories\\planrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F46A2E43-6B87-4A43-A512-BCCB67F63055}|SubscriptionAndMembershipManagementSystem.Application\\SubscriptionAndMembershipManagementSystem.Application.csproj|c:\\users\\nanochip\\desktop\\subscriptionandmembershipmanagementsystem\\subscriptionandmembershipmanagementsystem.application\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F46A2E43-6B87-4A43-A512-BCCB67F63055}|SubscriptionAndMembershipManagementSystem.Application\\SubscriptionAndMembershipManagementSystem.Application.csproj|solutionrelative:subscriptionandmembershipmanagementsystem.application\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F46A2E43-6B87-4A43-A512-BCCB67F63055}|SubscriptionAndMembershipManagementSystem.Application\\SubscriptionAndMembershipManagementSystem.Application.csproj|c:\\users\\nanochip\\desktop\\subscriptionandmembershipmanagementsystem\\subscriptionandmembershipmanagementsystem.application\\iservices\\iplanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F46A2E43-6B87-4A43-A512-BCCB67F63055}|SubscriptionAndMembershipManagementSystem.Application\\SubscriptionAndMembershipManagementSystem.Application.csproj|solutionrelative:subscriptionandmembershipmanagementsystem.application\\iservices\\iplanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F46A2E43-6B87-4A43-A512-BCCB67F63055}|SubscriptionAndMembershipManagementSystem.Application\\SubscriptionAndMembershipManagementSystem.Application.csproj|c:\\users\\nanochip\\desktop\\subscriptionandmembershipmanagementsystem\\subscriptionandmembershipmanagementsystem.application\\services\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F46A2E43-6B87-4A43-A512-BCCB67F63055}|SubscriptionAndMembershipManagementSystem.Application\\SubscriptionAndMembershipManagementSystem.Application.csproj|solutionrelative:subscriptionandmembershipmanagementsystem.application\\services\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ModuleApplicationDependencies.cs",
+              "DocumentMoniker": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.Application\\ModuleApplicationDependencies.cs",
+              "RelativeDocumentMoniker": "SubscriptionAndMembershipManagementSystem.Application\\ModuleApplicationDependencies.cs",
+              "ToolTip": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.Application\\ModuleApplicationDependencies.cs",
+              "RelativeToolTip": "SubscriptionAndMembershipManagementSystem.Application\\ModuleApplicationDependencies.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwBgAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T15:50:09.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "SubscriptionAndMembershipManagementSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem\\Program.cs",
+              "RelativeToolTip": "SubscriptionAndMembershipManagementSystem\\Program.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAMwIIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T15:48:43.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.Domain\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "SubscriptionAndMembershipManagementSystem.Domain\\Models\\Payment.cs",
+              "ToolTip": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.Domain\\Models\\Payment.cs",
+              "RelativeToolTip": "SubscriptionAndMembershipManagementSystem.Domain\\Models\\Payment.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAA8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T15:45:33.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PaymentConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.InfraStructure\\Configurations\\PaymentConfiguration.cs",
+              "RelativeDocumentMoniker": "SubscriptionAndMembershipManagementSystem.InfraStructure\\Configurations\\PaymentConfiguration.cs",
+              "ToolTip": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.InfraStructure\\Configurations\\PaymentConfiguration.cs",
+              "RelativeToolTip": "SubscriptionAndMembershipManagementSystem.InfraStructure\\Configurations\\PaymentConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T15:45:15.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.InfraStructure\\Context\\ApplicationDBContext.cs",
+              "RelativeDocumentMoniker": "SubscriptionAndMembershipManagementSystem.InfraStructure\\Context\\ApplicationDBContext.cs",
+              "ToolTip": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.InfraStructure\\Context\\ApplicationDBContext.cs",
+              "RelativeToolTip": "SubscriptionAndMembershipManagementSystem.InfraStructure\\Context\\ApplicationDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T15:41:06.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SubscriptionConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.InfraStructure\\Configurations\\SubscriptionConfiguration.cs",
+              "RelativeDocumentMoniker": "SubscriptionAndMembershipManagementSystem.InfraStructure\\Configurations\\SubscriptionConfiguration.cs",
+              "ToolTip": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.InfraStructure\\Configurations\\SubscriptionConfiguration.cs",
+              "RelativeToolTip": "SubscriptionAndMembershipManagementSystem.InfraStructure\\Configurations\\SubscriptionConfiguration.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwAgAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T15:37:50.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IPaymentProcessService.cs",
+              "DocumentMoniker": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.Application\\IServices\\IPaymentProcessService.cs",
+              "RelativeDocumentMoniker": "SubscriptionAndMembershipManagementSystem.Application\\IServices\\IPaymentProcessService.cs",
+              "ToolTip": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.Application\\IServices\\IPaymentProcessService.cs",
+              "RelativeToolTip": "SubscriptionAndMembershipManagementSystem.Application\\IServices\\IPaymentProcessService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T15:33:53.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PaymentProcessService.cs",
+              "DocumentMoniker": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.Application\\Services\\PaymentProcessService.cs",
+              "RelativeDocumentMoniker": "SubscriptionAndMembershipManagementSystem.Application\\Services\\PaymentProcessService.cs",
+              "ToolTip": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.Application\\Services\\PaymentProcessService.cs",
+              "RelativeToolTip": "SubscriptionAndMembershipManagementSystem.Application\\Services\\PaymentProcessService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T15:32:44.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PaymentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.InfraStructure\\Repositories\\PaymentRepository.cs",
+              "RelativeDocumentMoniker": "SubscriptionAndMembershipManagementSystem.InfraStructure\\Repositories\\PaymentRepository.cs",
+              "ToolTip": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.InfraStructure\\Repositories\\PaymentRepository.cs",
+              "RelativeToolTip": "SubscriptionAndMembershipManagementSystem.InfraStructure\\Repositories\\PaymentRepository.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAuwDYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T15:32:38.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ModuleInfrastractureDependencies.cs",
+              "DocumentMoniker": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.InfraStructure\\ModuleInfrastractureDependencies.cs",
+              "RelativeDocumentMoniker": "SubscriptionAndMembershipManagementSystem.InfraStructure\\ModuleInfrastractureDependencies.cs",
+              "ToolTip": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.InfraStructure\\ModuleInfrastractureDependencies.cs",
+              "RelativeToolTip": "SubscriptionAndMembershipManagementSystem.InfraStructure\\ModuleInfrastractureDependencies.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T15:12:54.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthenticationController.cs",
+              "DocumentMoniker": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem\\Controllers\\AuthenticationController.cs",
+              "RelativeDocumentMoniker": "SubscriptionAndMembershipManagementSystem\\Controllers\\AuthenticationController.cs",
+              "ToolTip": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem\\Controllers\\AuthenticationController.cs",
+              "RelativeToolTip": "SubscriptionAndMembershipManagementSystem\\Controllers\\AuthenticationController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAkwAsAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T15:00:19.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "GeneralResponse.cs",
+              "DocumentMoniker": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem\\Helpers\\GeneralResponse.cs",
+              "RelativeDocumentMoniker": "SubscriptionAndMembershipManagementSystem\\Helpers\\GeneralResponse.cs",
+              "ToolTip": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem\\Helpers\\GeneralResponse.cs",
+              "RelativeToolTip": "SubscriptionAndMembershipManagementSystem\\Helpers\\GeneralResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T14:58:29.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "SubscriptionAndMembershipManagementSystem\\appsettings.json",
+              "ToolTip": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem\\appsettings.json",
+              "RelativeToolTip": "SubscriptionAndMembershipManagementSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-03T14:40:59.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ErrorHandlerMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem\\MiddleWares\\ErrorHandlerMiddleware.cs",
+              "RelativeDocumentMoniker": "SubscriptionAndMembershipManagementSystem\\MiddleWares\\ErrorHandlerMiddleware.cs",
+              "ToolTip": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem\\MiddleWares\\ErrorHandlerMiddleware.cs",
+              "RelativeToolTip": "SubscriptionAndMembershipManagementSystem\\MiddleWares\\ErrorHandlerMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T14:38:54.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SubscriptionController.cs",
+              "DocumentMoniker": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem\\Controllers\\SubscriptionController.cs",
+              "RelativeDocumentMoniker": "SubscriptionAndMembershipManagementSystem\\Controllers\\SubscriptionController.cs",
+              "ToolTip": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem\\Controllers\\SubscriptionController.cs",
+              "RelativeToolTip": "SubscriptionAndMembershipManagementSystem\\Controllers\\SubscriptionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T14:36:37.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CheckoutController.cs",
+              "DocumentMoniker": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem\\Controllers\\CheckoutController.cs",
+              "RelativeDocumentMoniker": "SubscriptionAndMembershipManagementSystem\\Controllers\\CheckoutController.cs",
+              "ToolTip": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem\\Controllers\\CheckoutController.cs",
+              "RelativeToolTip": "SubscriptionAndMembershipManagementSystem\\Controllers\\CheckoutController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T14:34:43.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UserSubscriptionController.cs",
+              "DocumentMoniker": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem\\Controllers\\UserSubscriptionController.cs",
+              "RelativeDocumentMoniker": "SubscriptionAndMembershipManagementSystem\\Controllers\\UserSubscriptionController.cs",
+              "ToolTip": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem\\Controllers\\UserSubscriptionController.cs",
+              "RelativeToolTip": "SubscriptionAndMembershipManagementSystem\\Controllers\\UserSubscriptionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T14:33:45.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SubscriptionAndMembershipManagementSystem.csproj",
+              "DocumentMoniker": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.csproj",
+              "RelativeDocumentMoniker": "SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.csproj",
+              "ToolTip": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.csproj",
+              "RelativeToolTip": "SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-03T14:32:34.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CreatePlanDTO.cs",
+              "DocumentMoniker": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.Application\\DTOs\\Plans\\CreatePlanDTO.cs",
+              "RelativeDocumentMoniker": "SubscriptionAndMembershipManagementSystem.Application\\DTOs\\Plans\\CreatePlanDTO.cs",
+              "ToolTip": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.Application\\DTOs\\Plans\\CreatePlanDTO.cs",
+              "RelativeToolTip": "SubscriptionAndMembershipManagementSystem.Application\\DTOs\\Plans\\CreatePlanDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T14:32:09.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PlanController.cs",
+              "DocumentMoniker": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem\\Controllers\\PlanController.cs",
+              "RelativeDocumentMoniker": "SubscriptionAndMembershipManagementSystem\\Controllers\\PlanController.cs",
+              "ToolTip": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem\\Controllers\\PlanController.cs",
+              "RelativeToolTip": "SubscriptionAndMembershipManagementSystem\\Controllers\\PlanController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T14:29:25.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SubscribtionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.InfraStructure\\Repositories\\SubscribtionRepository.cs",
+              "RelativeDocumentMoniker": "SubscriptionAndMembershipManagementSystem.InfraStructure\\Repositories\\SubscribtionRepository.cs",
+              "ToolTip": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.InfraStructure\\Repositories\\SubscribtionRepository.cs",
+              "RelativeToolTip": "SubscriptionAndMembershipManagementSystem.InfraStructure\\Repositories\\SubscribtionRepository.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAQwGIAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T14:04:32.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PlanRepository.cs",
+              "DocumentMoniker": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.InfraStructure\\Repositories\\PlanRepository.cs",
+              "RelativeDocumentMoniker": "SubscriptionAndMembershipManagementSystem.InfraStructure\\Repositories\\PlanRepository.cs",
+              "ToolTip": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.InfraStructure\\Repositories\\PlanRepository.cs",
+              "RelativeToolTip": "SubscriptionAndMembershipManagementSystem.InfraStructure\\Repositories\\PlanRepository.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T14:03:58.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SubscriptionService.cs",
+              "DocumentMoniker": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.Application\\Services\\SubscriptionService.cs",
+              "RelativeDocumentMoniker": "SubscriptionAndMembershipManagementSystem.Application\\Services\\SubscriptionService.cs",
+              "ToolTip": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.Application\\Services\\SubscriptionService.cs",
+              "RelativeToolTip": "SubscriptionAndMembershipManagementSystem.Application\\Services\\SubscriptionService.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAzwE8AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T14:02:39.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IPlanService.cs",
+              "DocumentMoniker": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.Application\\IServices\\IPlanService.cs",
+              "RelativeDocumentMoniker": "SubscriptionAndMembershipManagementSystem.Application\\IServices\\IPlanService.cs",
+              "ToolTip": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.Application\\IServices\\IPlanService.cs",
+              "RelativeToolTip": "SubscriptionAndMembershipManagementSystem.Application\\IServices\\IPlanService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T13:25:58.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IPlanService.cs",
+              "DocumentMoniker": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.Application\\Services\\IPlanService.cs",
+              "RelativeDocumentMoniker": "SubscriptionAndMembershipManagementSystem.Application\\Services\\IPlanService.cs",
+              "ToolTip": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.Application\\Services\\IPlanService.cs",
+              "RelativeToolTip": "SubscriptionAndMembershipManagementSystem.Application\\Services\\IPlanService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T13:17:15.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.Application\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "SubscriptionAndMembershipManagementSystem.Application\\Services\\EmailService.cs",
+              "ToolTip": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.Application\\Services\\EmailService.cs",
+              "RelativeToolTip": "SubscriptionAndMembershipManagementSystem.Application\\Services\\EmailService.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T13:16:59.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AuthenticationService.cs",
+              "DocumentMoniker": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.Application\\Services\\AuthenticationService.cs",
+              "RelativeDocumentMoniker": "SubscriptionAndMembershipManagementSystem.Application\\Services\\AuthenticationService.cs",
+              "ToolTip": "C:\\Users\\NanoChip\\Desktop\\SubscriptionAndMembershipManagementSystem\\SubscriptionAndMembershipManagementSystem.Application\\Services\\AuthenticationService.cs",
+              "RelativeToolTip": "SubscriptionAndMembershipManagementSystem.Application\\Services\\AuthenticationService.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T13:16:56.15Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
